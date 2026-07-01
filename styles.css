@@ -1,0 +1,27 @@
+.alert-container {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  z-index: 9999;
+}
+
+.list-tasks-container {
+  margin-top: 20px;
+}
+
+.task-item {
+  border: solid 2px #eeeeee;
+}
+
+.task-type-default {
+  border-color: #eeeeee;
+}
+.task-type-pessoal {
+  border-color: #6688f6;
+}
+.task-type-trabalho {
+  border-color: #65bb72;
+}
+.task-type-estudo {
+  border-color: #d5d56e;
+}
